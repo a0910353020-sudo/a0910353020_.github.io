@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>學習心得</title>
+    <style>
+        body { background-color: #fff3e0; padding: 50px; }
+        .content { max-width: 600px; margin: auto; padding: 20px; background: white; }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <h1>學習心得</h1>
+        <p>透過本次網頁建置，我深入了解了高雄幾座代表性地標的設計語彙。從圖書館的懸吊工法到衛武營的曲面造型，建築不僅是機能空間，更是城市性格的延伸。</p>
+        <a href="index.html">返回首頁</a>
+    </div>
+</body>
+</html>

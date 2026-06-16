@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>高雄流行音樂中心</title>
+    <style>
+        body { background-color: #e0f7fa; padding: 40px; line-height: 1.6; }
+        img { max-width: 100%; height: auto; border: 5px solid white; }
+    </style>
+</head>
+<body>
+    <h1>高雄流行音樂中心</h1>
+    <img src="https://example.com/kaohsiung-music-center.jpg" alt="高流中心照片">
+    <p>這裡介紹高流中心的獨特設計與其對高雄港灣的景觀影響。</p>
+    <br>
+    <a href="index.html">← 返回首頁</a>
+</body>
+</html>

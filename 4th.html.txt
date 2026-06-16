@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>衛武營國家藝術文化中心</title>
+    <style>
+        /* 背景色採用與衛武營風格呼應的冷灰色調 */
+        body { 
+            background-color: #e8e8e8; 
+            font-family: "Microsoft JhengHei", sans-serif; 
+            line-height: 1.8; 
+            padding: 40px; 
+            color: #222;
+        }
+        
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-left: 8px solid #5d6d7e; /* 呼應建築線條的裝飾邊框 */
+        }
+
+        img { 
+            max-width: 100%; 
+            height: auto; 
+            border-radius: 4px;
+            margin-bottom: 20px;
+        }
+
+        h1 { color: #2c3e50; }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #5d6d7e;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .back-link:hover { background-color: #34495e; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>衛武營國家藝術文化中心</h1>
+    
+    <img src="您的圖片路徑.jpg" alt="衛武營國家藝術文化中心外觀">
+    
+    <p>衛武營國家藝術文化中心由荷蘭建築師法蘭韾·基恩（Francine Houben）設計，其靈感源自周邊茂密的榕樹群。這座建築以龐大的曲面屋頂聞名，不僅是全球規模最大的單一屋頂綜合劇院，也是連結藝術與市民生活的開放空間。</p>
+    
+    <h3>空間特色：</h3>
+    <p>建築內部設有歌劇院、音樂廳、戲劇院與表演廳，其流動的室內線條消弭了建築與地景的界線，讓整座建築彷彿從土地中自然生長出來。</p>
+
+    <a class="back-link" href="index.html">← 返回首頁</a>
+</div>
+
+</body>
+</html>

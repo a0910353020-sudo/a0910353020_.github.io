@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <title>高雄市立圖書館總館介紹</title>
+    <style>
+        /* 背景顏色與文字設定 */
+        body { 
+            background-color: #fdfaf6; 
+            font-family: "Microsoft JhengHei", sans-serif; 
+            line-height: 1.8; 
+            padding: 40px; 
+            color: #333;
+        }
+        
+        /* 容器設計，讓內容更集中 */
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        /* 圖片樣式 */
+        img { 
+            max-width: 100%; 
+            height: auto; 
+            border-radius: 5px; 
+            margin-bottom: 20px;
+        }
+
+        /* 返回按鈕樣式 */
+        .back-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 10px 20px;
+            background-color: #2c3e50;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>高雄市立圖書館總館</h1>
+    
+    <img src="您的圖片路徑.jpg" alt="高雄市立圖書館總館外觀">
+    
+    <p>高雄市立圖書館總館是全球首座懸吊式綠建築，設計核心強調與自然的共生。其特殊的建築工法不僅突破了傳統圖書館的空間限制，更創造了寬敞的閱讀視野，讓讀者在書香中也能俯瞰高雄港灣的景致。</p>
+    
+    <h3>設計亮點：</h3>
+    <ul>
+        <li>懸吊式結構工法</li>
+        <li>大量的玻璃帷幕，採光極佳</li>
+        <li>景觀空中花園設計</li>
+    </ul>
+
+    <a class="back-link" href="index.html">← 返回首頁</a>
+</div>
+
+</body>
+</html>
